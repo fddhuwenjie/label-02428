@@ -1,0 +1,61 @@
+# ===== Backend (Java/Spring Boot) =====
+backend/target/
+backend/*.jar
+backend/*.war
+backend/*.class
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+
+# IDE
+backend/.idea/
+backend/*.iml
+backend/.settings/
+backend/.project
+backend/.classpath
+
+# Logs
+backend/logs/
+backend/*.log
+
+# ===== Frontend (Node.js/Vue) =====
+frontend-admin/node_modules/
+frontend-admin/dist/
+frontend-admin/.npm/
+frontend-admin/npm-debug.log*
+frontend-admin/yarn-debug.log*
+frontend-admin/yarn-error.log*
+
+# Vue CLI
+frontend-admin/.env.local
+frontend-admin/.env.*.local
+
+# ===== Common =====
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Docker
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
